@@ -22,7 +22,10 @@ Base URL :
     * 스터디 신청
     * 스터디 선발
 * 스터디 진행
-    * [게시판 - 신종화](https://github.com/study-project-multicampus/springboot_server/wiki/스터디-게시판)
+    * [[POST]게시판등록 - 신종화](https://github.com/study-project-multicampus/springboot_server/wiki/스터디-게시판)
+    * [[POST]게시판조회 - 신종화]
+    * [[POST]게시판수정 - 신종화]
+    * [[POST]게시판삭제 - 신종화]
     * 일정
     * 게시판(댓글)
 * 관리자
