@@ -9,9 +9,9 @@
 
 | key     | 설명               | 타입   | 비고 |
 | ------- | ------------------ | ------ | ---- |
-| member_name | 회원의 아이디 값   | String |      |
-| member_pw | 회원의 비밀번호 값 | String |      |
-| member_email | 회원의 이메일 값 | String |      |
+| user_name | 회원의 아이디 값   | String |      |
+| user_pw | 회원의 비밀번호 값 | String |      |
+| user_email | 회원의 이메일 값 | String |      |
 
 
    
