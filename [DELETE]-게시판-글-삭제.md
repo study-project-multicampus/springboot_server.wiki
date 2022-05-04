@@ -2,7 +2,7 @@
 
 |메소드|경로|짧은 설명|
 |---|---|---|
-|DELETE|/users/notice|게시판 글 삭제|
+|DELETE|/study/notice|게시판 글 삭제|
 
 
 요청값 설명
