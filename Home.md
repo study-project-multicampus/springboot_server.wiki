@@ -10,7 +10,7 @@ Base URL :
 * 마이페이지
     * [GET] 회원정보 조회 - 여동엽
     * [PUT] 회원정보 수정 - 여동엽
-    * [DELETE] 회원 탈퇴 - 여동엽
+    * [[DELETE] 회원 탈퇴 - 여동엽](https://github.com/study-project-multicampus/springboot_server/wiki/%5BDELETE%5D-%ED%9A%8C%EC%9B%90-%ED%83%88%ED%87%B4)
 * 홈
     * [GET] 가입 가능한 스터디 목록 가져오기
 * 스터디 모집
