@@ -31,7 +31,7 @@ Base URL :
 * 관리자
     * [GET] 관리자_회원 조회
     * [DELETE] 관리자_회원 삭제
-    * [GET] 관리자_스터디 게시판 조회(https://github.com/study-project-multicampus/springboot_server/wiki/[GET] 관리자_스터디 게시판 조회)
+    * [[GET] 관리자_스터디 게시판 조회](https://github.com/study-project-multicampus/springboot_server/wiki/%5BGET%5D-%EA%B4%80%EB%A6%AC%EC%9E%90_%EC%8A%A4%ED%84%B0%EB%94%94-%EA%B2%8C%EC%8B%9C%ED%8C%90-%EC%A1%B0%ED%9A%8C)
     * [DELETE] 관리자_스터디 게시판 삭제
 
 
