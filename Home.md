@@ -8,7 +8,7 @@ Base URL :
     * [[POST] 로그인 - 여동엽 ](https://github.com/study-project-multicampus/springboot_server/wiki/%5BPOST%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
     * [POST] 회원가입 - 여동엽
 * 마이페이지
-    * [GET] 회원정보 조회 - 여동엽
+    * [[GET] 회원정보 조회 - 여동엽](https://github.com/study-project-multicampus/springboot_server/wiki/%5BGET%5D-%ED%9A%8C%EC%9B%90-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
     * [PUT] 회원정보 수정 - 여동엽
     * [[DELETE] 회원 탈퇴 - 여동엽](https://github.com/study-project-multicampus/springboot_server/wiki/%5BDELETE%5D-%ED%9A%8C%EC%9B%90-%ED%83%88%ED%87%B4)
 * 홈
