@@ -26,7 +26,10 @@ Base URL :
     * [[GET]게시판 글 조회 - 신종화](https://github.com/study-project-multicampus/springboot_server/wiki/%5BGET%5D-게시판-글-조회)
     * [[PUT]게시판 글 수정 - 신종화](https://github.com/study-project-multicampus/springboot_server/wiki/%5BPUT%5D-게시판-글-수정)
     * [[DELETE]게시판 글 삭제 - 신종화](https://github.com/study-project-multicampus/springboot_server/wiki/%5BDELETE%5D-게시판-글-삭제)
-    * 일정
+    * [[POST]일정 등록 - 신종화](https://github.com/study-project-multicampus/springboot_server/wiki/%5BPOST%5D-일정-등록)
+    * [[GET]일정 조회 - 신종화](https://github.com/study-project-multicampus/springboot_server/wiki/%5BGET%5D-일정-조회)
+    * [[PUT]일정 수정 - 신종화](https://github.com/study-project-multicampus/springboot_server/wiki/%5BPUT%5D-일정-수정)
+    * [[DELETE]일정 삭제 - 신종화](https://github.com/study-project-multicampus/springboot_server/wiki/%5BDELETE%5D-일정-삭제)
     * 게시판(댓글)
 * 관리자
     * [GET] 관리자_회원 조회
