@@ -6,11 +6,11 @@ Base URL :
 
 * 회원관리
     * [[POST] 로그인 - 여동엽 ](https://github.com/study-project-multicampus/springboot_server/wiki/%5BPOST%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
-    * [POST] 회원가입
+    * [POST] 회원가입 - 여동엽
 * 마이페이지
-    * [GET] 회원정보 조회
-    * [PUT] 회원정보 수정
-    * [DELETE] 회원 탈퇴
+    * [GET] 회원정보 조회 - 여동엽
+    * [PUT] 회원정보 수정 - 여동엽
+    * [DELETE] 회원 탈퇴 - 여동엽
 * 홈
     * [GET] 가입 가능한 스터디 목록 가져오기
 * 스터디 모집
