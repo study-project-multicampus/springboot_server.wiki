@@ -4,6 +4,7 @@
 | DELETE | /study/notice | 게시판 글 삭제 | 
 
 
+
 요청값 설명
 
 | Key | 설명 | 타입 | 비고 | 
